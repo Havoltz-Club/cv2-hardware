@@ -1,0 +1,4 @@
+version: "1.0.0"
+description: Copilot Car Camera Streamer
+dependencies:
+  esp_camera: ">=0.0.1"
